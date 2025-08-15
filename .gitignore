@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment variables and virtualenvs
+.env
+.venv
+ENV/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Model and vectorizer files
+spam_model.pkl
+vectorizer.pkl
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE specific files
+.vscode/
+.idea/
